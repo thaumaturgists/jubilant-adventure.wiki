@@ -7,6 +7,7 @@
 [GitHub Compose ](https://github.com/docker/compose) | 
 [Docker Networking Plugins](https://github.com/moby/libnetwork) | 
 [Docker-Hub Compose](https://docs.docker.com/compose/) | 
+[Docker-Hub Volumes](https://docs.docker.com/engine/storage/volumes/) | 
 [GitHub nginx](https://github.com/nginx/nginx) | 
 [nginx.org](https://nginx.org/) | 
 
