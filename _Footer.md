@@ -13,7 +13,7 @@
 [Kubernetes](https://github.com/kubernetes/kubernetes) | 
 [Ansible](https://github.com/ansible/ansible) |
 ### Docker Hub:
-[Docker Hub](https://hub.docker.com/)
+[Docker Hub](https://hub.docker.com/) | 
 [Compose](https://docs.docker.com/compose/) | 
 [Volumes](https://docs.docker.com/engine/storage/volumes/) | 
 ### Website 
