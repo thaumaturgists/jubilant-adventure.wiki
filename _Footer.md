@@ -5,6 +5,7 @@
 [GitHub Docker CLI ](https://github.com/docker/cli) | 
 [GitHub Docker](https://github.com/docker/docker) | 
 [GitHub Compose ](https://github.com/docker/compose) | 
+[Docker Networking Plugins](https://github.com/moby/libnetwork) | 
 [Docker-Hub Compose](https://docs.docker.com/compose/) | 
 [GitHub nginx](https://github.com/nginx/nginx) | 
 [nginx.org](https://nginx.org/) | 
