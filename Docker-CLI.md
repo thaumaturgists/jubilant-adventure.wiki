@@ -54,12 +54,12 @@
 
 So, to sum it all up:
 
-- **Docker** is like a super cool toy box for computer programs, helping you keep everything organized.
+- **[Docker](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Basics)** is like a super cool toy box for computer programs, helping you keep everything organized.
 - **[Images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)** are like recipes that tell you how to make a program.
 - **[Containers](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers)** are the actual programs running, just like cakes made from recipes.
 - **[Dockerfiles](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Dockerfile)** are detailed recipes that explain how to create [images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images).
 - **[Volumes](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Volumes)** are special boxes for keeping important data safe.
-- **Networks** are like groups of friends that allow [containers](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers) to talk to each other.
+- **[Networks](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Networking)** are like groups of friends that allow [containers](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers) to talk to each other.
 
 With Docker, you can easily pull [images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images), run [containers](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers), check what’s running, and manage everything just like you would with your toys and cakes. It makes it super easy to work with programs, and you can share them with others without worrying about whether they’ll work on their computers.
 
