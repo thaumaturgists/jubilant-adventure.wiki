@@ -24,7 +24,7 @@ Imagine you want to build a really cool LEGO city. In this city, you have differ
 ### 6. Environment Variables
 - These are like secret codes or special instructions that help your buildings know how to behave. For example, if your school needs to know how many students are in it, you can give it a special code (an environment variable) that tells it that information. In Docker Compose, you can set these codes so that each service knows what to do.
 
-### 7. Networks
+### 7. [Networks](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Networking)
 - Think of networks as the roads that connect your buildings in the LEGO city. If the school needs to talk to the hospital, they need a road to do that. In Docker Compose, it automatically creates a network so that all your services can communicate with each other easily.
 
 ## Putting It All Together
