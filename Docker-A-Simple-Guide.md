@@ -37,11 +37,11 @@ Now, imagine you have a huge party with lots of kids, and you need to make sure 
 
 ## Networking and Storage
 
-### 1. Networking
+### 1. [Networking](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Networking)
 - When you want to talk to your friends at the picnic, you need to be able to reach them. In Docker, containers can talk to each other through something called networking. This helps them share information and work together.
 
-### 2. Storage
-- Sometimes, you want to keep some of your toys safe even after you close your lunchbox. In Docker, you can use something called **volumes** to store data that you want to keep safe, even if you stop or remove a container.
+### 2. [Storage](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Volumes)
+- Sometimes, you want to keep some of your toys safe even after you close your lunchbox. In Docker, you can use something called **[volumes](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Volumes)** to store data that you want to keep safe, even if you stop or remove a container.
 
 ## Best Practices
 
