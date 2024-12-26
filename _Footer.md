@@ -1,5 +1,5 @@
-nginx official pages:
-GitHub:
+# nginx official pages:
+## GitHub:
 [github.com/docker/compose](https://github.com/docker/compose)
-Docker Hub:
+## Docker Hub:
 [docs.docker.com/compose](https://docs.docker.com/compose/)
