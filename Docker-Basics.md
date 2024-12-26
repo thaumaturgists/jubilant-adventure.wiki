@@ -75,7 +75,7 @@ Just like you want to pack your lunchbox neatly, there are best practices for us
 
 - **Keep it simple**: Don’t pack too many things in one lunchbox. Make sure each container does one job well.
 - **Share your recipes**: If you find a great recipe ([image](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)), share it with your friends so they can use it too.
-- **Stay safe**: Make sure your lunchbox is clean and safe to eat from, just like keeping your containers secure from bad stuff.
+- **Stay safe**: Make sure your lunchbox is clean and safe to eat from, just like keeping your [containers](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers) secure from bad stuff.
 
 ## Hands-On Practice
 
