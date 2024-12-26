@@ -14,7 +14,7 @@ Imagine you have a toy box. In this toy box, you can keep all your toys organize
 
 ## 2. [Images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)
 - **What are they?**  
-  Think of an image like a recipe for a cake. The recipe tells you what ingredients you need and how to put them together. An image is a special file that has all the instructions and ingredients needed to create a [container](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers).
+  Think of an [image](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images) like a recipe for a cake. The recipe tells you what ingredients you need and how to put them together. An [image](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images) is a special file that has all the instructions and ingredients needed to create a [container](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers).
   
 - **How do they work?**  
   When you want to make a new toy box ([container](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers)), you look at the recipe ([image](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)) and follow the steps to create it. Images are like blueprints that help you build your toy boxes.
