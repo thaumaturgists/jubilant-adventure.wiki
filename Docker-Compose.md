@@ -12,7 +12,7 @@ Imagine you want to build a really cool LEGO city. In this city, you have differ
 ### 2. Services
 - Each building in your LEGO city is a service. For example, the school could be a service that helps kids learn (like a web server), and the hospital could be a service that takes care of sick people (like a database). In Docker Compose, you define each service in the YAML file, telling it what kind of building (or container) it is and what it needs to work.
 
-### 3. Images
+### 3. [Images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)
 - An image is like a LEGO set that you can use to build your service. It contains all the pieces you need to create that building. For example, if you want to build a school, you might use a specific LEGO set that has all the right pieces. In Docker, images are pre-made packages that contain everything needed to run a service.
 
 ### 4. Ports
