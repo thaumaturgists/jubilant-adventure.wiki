@@ -1,7 +1,7 @@
 # Official pages:
 [GitHub docker-library/official-images](https://github.com/docker-library/official-images) | 
 [GitHub Docker Tools and Components](https://github.com/docker) | 
-[GitHub Docker Hub API](https://github.com/docker/hub-tool).
+[GitHub Docker Hub API](https://github.com/docker/hub-tool) | 
 [GitHub Docker CLI ](https://github.com/docker/cli) | 
 [GitHub Docker](https://github.com/docker/docker) | 
 [GitHub Compose ](https://github.com/docker/compose) | 
