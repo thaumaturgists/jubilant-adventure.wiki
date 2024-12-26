@@ -14,6 +14,7 @@
 [Actions documentation](https://docs.github.com/en/actions) | 
 [nginx](https://github.com/nginx/nginx) |
 [postgres](https://github.com/postgres/postgres) | 
+[R](https://github.com/wch/r-source) | 
 
 [Kubernetes](https://github.com/kubernetes/kubernetes) | 
 [Ansible](https://github.com/ansible/ansible) |
@@ -21,8 +22,9 @@
 [Docker Hub](https://hub.docker.com/) | 
 [Compose](https://docs.docker.com/compose/) | 
 [Volumes](https://docs.docker.com/engine/storage/volumes/) | 
-### Website 
+### Websites 
 [nginx.org](https://nginx.org/) | 
 [postgresql.org](https://www.postgresql.org/) | 
+[r-project.org](https://www.r-project.org/) | 
 
  
