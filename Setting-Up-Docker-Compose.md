@@ -1,4 +1,4 @@
-# Understanding Docker Compose for Kids
+# Understanding Docker Compose
 
 ## What is Docker?
 
