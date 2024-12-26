@@ -9,7 +9,7 @@ Imagine you have a big box of LEGO bricks, and you’re building a really cool c
 1. **Branch Name:**
    - Think of a branch like a path in a park. Each path can lead to different areas of the park. The branch name is like the name of that path. For example, you might have a path called "Main Path" where everyone walks. In a project, the "main" branch is where the final version of your work lives.
 
-2. **Require Pull Request Reviews Before Merging:**
+2. **[Require Pull Request Reviews Before Merging:](https://github.com/thaumaturgists/jubilant-adventure/wiki/Require-Pull-Request-Reviews-Before-Merging)**
    - Imagine you built a part of the castle, and before you add it to the main castle, you want your friend to check it out. This rule means that before anyone can add their work to the main branch, someone else has to look at it and say, “Yep, that looks good!” This helps catch mistakes and makes sure everything fits well together.
 
 3. **Require Status Checks to Pass Before Merging:**
