@@ -19,7 +19,7 @@ Imagine you have a toy box. In this toy box, you can keep all your toys organize
 - **How do they work?**  
   When you want to make a new toy box ([container](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers)), you look at the recipe ([image](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)) and follow the steps to create it. [Images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images) are like blueprints that help you build your toy boxes.
 
-## 3. [Dockerfile](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Dockerfile)
+## 3. [Dockerfile](https://github.com/thaumaturgists/jubilant-adventure/wiki/Dockerfile)
 - **What is it?**  
   A [Dockerfile](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Dockerfile) is like a list of instructions for making a toy box. It tells you what kind of box to use, what toys to put inside, and how to set everything up.
   
