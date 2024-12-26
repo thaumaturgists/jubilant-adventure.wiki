@@ -40,7 +40,7 @@ Here, we have a player called "web" that uses a special tool (called an image) c
 
 - **networks:** This is like the playground where all the players hang out. It tells Docker which playground (or network) the service should join.
 
-### 3. Networks
+### 3. [Networks](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Networking)
 **What it is:** Networks are like the different playgrounds where our services can play together. If they’re on the same playground, they can talk to each other easily.
 
 **Example:**
@@ -51,7 +51,7 @@ networks:
 ```
 Here, we’re creating a playground called "my_network" where our services can play together.
 
-### 4. Volumes
+### 4. [Volumes](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Volumes)
 **What it is:** Volumes are like treasure chests where we keep important things safe. Even if our service goes away, the treasure (data) inside the chest stays safe.
 
 **Example:**
