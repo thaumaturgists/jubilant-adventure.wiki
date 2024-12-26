@@ -34,7 +34,7 @@ Imagine you have a toy box. In this toy box, you can keep all your toys organize
 
 ## 4. [Docker Hub](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Hub)
 - **What is it?**  
-  Imagine a big toy store where you can find all kinds of toy boxes (images) made by other kids. Docker Hub is like that store, but for computer programs. It’s a place where people can share their toy boxes with everyone.
+  Imagine a big toy store where you can find all kinds of toy boxes ([images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)) made by other kids. Docker Hub is like that store, but for computer programs. It’s a place where people can share their toy boxes with everyone.
   
 - **Why is it useful?**  
   If you want to play with a cool robot toy box that someone else made, you can go to Docker Hub, find it, and bring it home to play with!
@@ -53,7 +53,7 @@ Imagine you have a toy box. In this toy box, you can keep all your toys organize
   Sometimes, you want to play with more than one toy box at a time, like a robot and a spaceship. Docker Compose is like a special game plan that helps you set up all your toy boxes together so they can play nicely.
   
 - **How does it work?**  
-  You write down a list (in a YAML file) of all the toy boxes you want to use and how they should work together. Then, with one command, you can set them all up at once!
+  You write down a list ([in a YAML file](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Compose-YAML-File)) of all the toy boxes you want to use and how they should work together. Then, with one command, you can set them all up at once!
 
 ## 7. [Volumes](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Volumes)
 - **What are they?**  
