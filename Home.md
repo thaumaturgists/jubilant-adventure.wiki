@@ -12,7 +12,7 @@ This project aims to progress my learning of R using Docker on GitHub and to set
 ## Project Goals
 The main goals of the Jubilant Adventure project are:
 
-- **[Learn Docker](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-A-Simple-Guide)**: Gain a comprehensive understanding of Docker, including containerization, images, and orchestration.
+- **[Learn Docker](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Basics)**: Gain a comprehensive understanding of Docker, including containerization, images, and orchestration.
 - **[GitHub Integration](https://github.com/thaumaturgists/jubilant-adventure/wiki/GitHub-Integration)**: Explore how to effectively use GitHub for version control and collaboration.
 - **[Wiki Setup](https://github.com/thaumaturgists/jubilant-adventure/wiki/Wiki%E2%80%90-GitHub-Wiki-Setup-Guide)**: Create a detailed wiki to document the learning process, project structure, and any relevant information.
 
