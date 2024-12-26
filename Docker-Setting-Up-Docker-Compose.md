@@ -6,7 +6,7 @@ Imagine you have a toy box. In this toy box, you can keep all your toys organize
 
 ## What is Docker Compose?
 
-Now, let’s say you have a big playset with different toys that need to work together, like a castle, knights, and dragons. **Docker Compose** is like a set of instructions that tells you how to set up all those toys together so they can play nicely. It helps you manage multiple toys (or applications) at once.
+Now, let’s say you have a big playset with different toys that need to work together, like a castle, knights, and dragons. **[Docker Compose](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Compose)** is like a set of instructions that tells you how to set up all those toys together so they can play nicely. It helps you manage multiple toys (or applications) at once.
 
 ## The `docker-compose.yml` File
 
