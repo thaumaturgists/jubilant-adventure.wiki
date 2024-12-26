@@ -18,7 +18,7 @@ Imagine you want to build a really cool LEGO city. In this city, you have differ
 ### 4. Ports
 - Ports are like doors to your buildings. If you want to go into the school, you need to know which door to use. In Docker Compose, you can tell it which doors (or ports) to open so that people (or other services) can get in and out. For example, if your web service is on port 80, it’s like saying, “You can enter the school through door number 80!”
 
-### 5. Volumes
+### 5. [Volumes](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Volumes)
 - Imagine you have a special box where you keep all your LEGO pieces safe, even when you’re not playing. In Docker, volumes are like that box. They help keep important data safe, so even if you take your building apart and put it back together later, you still have all the important stuff inside.
 
 ### 6. Environment Variables
