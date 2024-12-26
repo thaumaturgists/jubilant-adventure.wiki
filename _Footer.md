@@ -2,7 +2,7 @@
 ### GitHub:
 [Docs](https://docs.github.com) | 
 [GNU Core Utilities](https://github.com/coreutils/coreutils) | 
-[Linux Kernel](https://github.com/torvalds/linux)
+[Linux Kernel](https://github.com/torvalds/linux) | 
 [Docker](https://github.com/docker/docker) | 
 [docker-library/official-images](https://github.com/docker-library/official-images) | 
 [Docker Tools and Components](https://github.com/docker) | 
