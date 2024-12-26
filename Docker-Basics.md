@@ -64,7 +64,7 @@ Imagine you have a toy box. In this toy box, you can keep all your toys organize
 
 ## 8. [Networking](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Networking)
 - **What is it?**  
-  Networking is like having a walkie-talkie that lets your toy boxes talk to each other. If your robot wants to tell your spaceship something, they need a way to communicate.
+  [Networking](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Networking) is like having a walkie-talkie that lets your toy boxes talk to each other. If your robot wants to tell your spaceship something, they need a way to communicate.
   
 - **How does it work?**  
   Docker provides different ways for toy boxes to connect, just like you can use different channels on your walkie-talkie. This way, they can share information and work together to have more fun!
@@ -79,7 +79,7 @@ Just like you want to pack your lunchbox neatly, there are best practices for us
 
 ## Hands-On Practice
 
-The best way to learn is by doing! You can set up Docker on your computer and start creating your own containers. Try building a simple program and see how it works in a container. It’s like making your own lunchbox and sharing it with friends!
+The best way to learn is by doing! You can set up Docker on your computer and start creating your own [containers](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers). Try building a simple program and see how it works in a [container](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers). It’s like making your own lunchbox and sharing it with friends!
 
 ## Conclusion
 So, Docker is like a magical way to create and manage toy boxes ([containers](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers)) for computer programs. It helps keep everything organized, makes it easy to share with friends, and allows different programs to work together smoothly. Just like playing with toys, Docker makes it fun and easy to build and run applications!
