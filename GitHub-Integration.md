@@ -33,7 +33,7 @@
 
 Sure! Let’s continue with the explanation of security and permissions in GitHub.
 
-### 8. **Security and Permissions**
+### 8. **[Security and Permissions](https://github.com/thaumaturgists/jubilant-adventure/wiki/Important-Security-and-Permissions-%E2%80%90-Integrating-Docker-with-GitHub)**
    - **[Use Branch Protection Rules](https://github.com/thaumaturgists/jubilant-adventure/wiki/Branch-Protection-Rules)**: You can set rules to protect important parts of your project, like the main branch. This means that before anyone can make changes to it, they have to go through a review process. It’s like having a teacher check your work before you can turn it in, ensuring that everything is correct and safe.
 
 ### Summary
