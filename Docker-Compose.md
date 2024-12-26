@@ -1,6 +1,6 @@
 # Understanding Docker Compose
 
-## What is Docker Compose?
+## [What is Docker Compose?](https://github.com/docker/compose)
 
 Imagine you want to build a really cool LEGO city. In this city, you have different buildings like a school, a hospital, and a grocery store. Each building is like a different part of your application. Docker Compose is like the instruction manual that helps you put all these buildings together in one place so they can work together nicely.
 
