@@ -12,3 +12,5 @@
 [GitHub nginx](https://github.com/nginx/nginx) | 
 [nginx.org](https://nginx.org/) | 
 
+[GitHub Kubernetes](https://github.com/kubernetes/kubernetes) | 
+[GitHub Ansible](https://github.com/ansible/ansible) | 
