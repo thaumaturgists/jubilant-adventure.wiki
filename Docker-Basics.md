@@ -17,14 +17,14 @@ Imagine you have a toy box. In this toy box, you can keep all your toys organize
   Think of an [image](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images) like a recipe for a cake. The recipe tells you what ingredients you need and how to put them together. An [image](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images) is a special file that has all the instructions and ingredients needed to create a [container](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers).
   
 - **How do they work?**  
-  When you want to make a new toy box ([container](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers)), you look at the recipe ([image](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)) and follow the steps to create it. Images are like blueprints that help you build your toy boxes.
+  When you want to make a new toy box ([container](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers)), you look at the recipe ([image](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)) and follow the steps to create it. [Images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images) are like blueprints that help you build your toy boxes.
 
 ## 3. [Dockerfile](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Dockerfile)
 - **What is it?**  
   A [Dockerfile](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Dockerfile) is like a list of instructions for making a toy box. It tells you what kind of box to use, what toys to put inside, and how to set everything up.
   
 - **Example**:  
-  If you wanted to make a toy box for a robot, your Dockerfile might say:
+  If you wanted to make a toy box for a robot, your [Dockerfile](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Dockerfile) might say:
   ```dockerfile
   FROM robot-box
   ADD robot-parts .
@@ -34,10 +34,10 @@ Imagine you have a toy box. In this toy box, you can keep all your toys organize
 
 ## 4. [Docker Hub](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Hub)
 - **What is it?**  
-  Imagine a big toy store where you can find all kinds of toy boxes ([images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)) made by other kids. Docker Hub is like that store, but for computer programs. It’s a place where people can share their toy boxes with everyone.
+  Imagine a big toy store where you can find all kinds of toy boxes ([images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)) made by other kids. [Docker Hub](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Hub) is like that store, but for computer programs. It’s a place where people can share their toy boxes with everyone.
   
 - **Why is it useful?**  
-  If you want to play with a cool robot toy box that someone else made, you can go to Docker Hub, find it, and bring it home to play with!
+  If you want to play with a cool robot toy box that someone else made, you can go to [Docker Hub](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Hub), find it, and bring it home to play with!
 
 ## 5. [Docker CLI (Command Line Interface)](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-CLI)
 - **What is it?**  
@@ -82,4 +82,4 @@ Just like you want to pack your lunchbox neatly, there are best practices for us
 The best way to learn is by doing! You can set up Docker on your computer and start creating your own containers. Try building a simple program and see how it works in a container. It’s like making your own lunchbox and sharing it with friends!
 
 ## Conclusion
-So, Docker is like a magical way to create and manage toy boxes (containers) for computer programs. It helps keep everything organized, makes it easy to share with friends, and allows different programs to work together smoothly. Just like playing with toys, Docker makes it fun and easy to build and run applications!
+So, Docker is like a magical way to create and manage toy boxes ([containers](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers)) for computer programs. It helps keep everything organized, makes it easy to share with friends, and allows different programs to work together smoothly. Just like playing with toys, Docker makes it fun and easy to build and run applications!
