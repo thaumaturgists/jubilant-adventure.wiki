@@ -10,7 +10,7 @@ Imagine you have a toy box. In this toy box, you can keep all your toys organize
   Imagine you have a toy box. Each toy in the box is different, and they all need their own space to play without getting mixed up. A [container](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers) is like a toy box for computer programs. It keeps everything a program needs—like its toys (code, libraries, and tools)—all together in one place.
   
 - **Why are they cool?**  
-  Containers are super light and can be moved around easily. You can take your toy box to a friend’s house, and all your toys will work just the same there!
+  [Containers](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers) are super light and can be moved around easily. You can take your toy box to a friend’s house, and all your toys will work just the same there!
 
 ## 2. [Images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)
 - **What are they?**  
