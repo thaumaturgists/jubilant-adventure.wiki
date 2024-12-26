@@ -1,19 +1,19 @@
 # Docker Basics Explained Easy
-## 1. Containers
+## 1. [Containers](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Containers)
 - **What are they?**  
   Imagine you have a toy box. Each toy in the box is different, and they all need their own space to play without getting mixed up. A container is like a toy box for computer programs. It keeps everything a program needs—like its toys (code, libraries, and tools)—all together in one place.
   
 - **Why are they cool?**  
   Containers are super light and can be moved around easily. You can take your toy box to a friend’s house, and all your toys will work just the same there!
 
-## 2. Images
+## 2. [Images](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Images)
 - **What are they?**  
   Think of an image like a recipe for a cake. The recipe tells you what ingredients you need and how to put them together. An image is a special file that has all the instructions and ingredients needed to create a container.
   
 - **How do they work?**  
   When you want to make a new toy box (container), you look at the recipe (image) and follow the steps to create it. Images are like blueprints that help you build your toy boxes.
 
-## 3. Dockerfile
+## 3. [Dockerfile](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Dockerfile)
 - **What is it?**  
   A Dockerfile is like a list of instructions for making a toy box. It tells you what kind of box to use, what toys to put inside, and how to set everything up.
   
@@ -26,14 +26,14 @@
   CMD ["start-robot"]
   ```
 
-## 4. Docker Hub
+## 4. [Docker Hub](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Hub)
 - **What is it?**  
   Imagine a big toy store where you can find all kinds of toy boxes (images) made by other kids. Docker Hub is like that store, but for computer programs. It’s a place where people can share their toy boxes with everyone.
   
 - **Why is it useful?**  
   If you want to play with a cool robot toy box that someone else made, you can go to Docker Hub, find it, and bring it home to play with!
 
-## 5. Docker CLI (Command Line Interface)
+## 5. [Docker CLI (Command Line Interface)](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-CLI)
 - **What is it?**  
   The Docker CLI is like a magic wand that lets you tell your computer what to do with your toy boxes. Instead of clicking buttons, you type commands to create, start, or stop your toy boxes.
   
@@ -42,21 +42,21 @@
   - `docker ps`: This command is like asking, “Which toy boxes are open right now?”
   - `docker images`: This is like checking what toy boxes you have in your toy store.
 
-## 6. Docker Compose
+## 6. [Docker Compose](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Compose)
 - **What is it?**  
   Sometimes, you want to play with more than one toy box at a time, like a robot and a spaceship. Docker Compose is like a special game plan that helps you set up all your toy boxes together so they can play nicely.
   
 - **How does it work?**  
   You write down a list (in a YAML file) of all the toy boxes you want to use and how they should work together. Then, with one command, you can set them all up at once!
 
-## 7. Volumes
+## 7. [Volumes](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Volumes)
 - **What are they?**  
   Imagine you have a special shelf where you keep your favorite toys so you can play with them anytime, even if you put your toy boxes away. Volumes are like that shelf for your computer programs.
   
 - **Why are they important?**  
   They help keep important stuff safe, like scores in a game or pictures in an app, even if you close the toy box (container). This way, when you open it again, everything is just as you left it!
 
-## 8. Networking
+## 8. [Networking](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Networking)
 - **What is it?**  
   Networking is like having a walkie-talkie that lets your toy boxes talk to each other. If your robot wants to tell your spaceship something, they need a way to communicate.
   
