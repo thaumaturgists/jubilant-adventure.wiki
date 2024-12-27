@@ -1,4 +1,4 @@
-# Official pages:
+# Official Reference Pages:
 ### GitHub:
 [Docs](https://docs.github.com) | 
 [GNU Core Utilities](https://github.com/coreutils/coreutils) | 
