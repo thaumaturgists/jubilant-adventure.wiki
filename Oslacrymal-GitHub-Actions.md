@@ -67,4 +67,67 @@ So, in summary:
 - **Conditional execution** is like giving the robot rules about when to do chores.
 - **Pausing a job** is like making the robot wait for your approval before it continues.
 
+# Manual Approval Job
+
+This document describes a job that requires manual approval before proceeding. The job is set up to run on an Ubuntu environment and continuously checks for approval.
+
+## Job Configuration
+
+```yaml
+approval:  # This job is for manual approval
+  runs-on: ubuntu-latest  
+  needs: manual_trigger  # Getting Ready
+  steps:
+    - name: Wait for Approval
+      id: wait_for_approval  # Waiting for Permission
+      run: |
+        echo "Waiting for approval..."  # Checking for Approval
+        # Loop until the approval condition is met  # Looping
+        while true; do
+          # Check for a specific file or condition
+          if [ -f "approve.txt" ]; then  # Getting the Thumbs-Up
+            echo "Approval received."
+            break
+          fi
+          echo "Approval not yet received. Waiting..."
+          sleep 30  # Wait for 30 seconds before checking again
+        done 
+```
+
+## Explanation
+
+Imagine you have a robot that helps you with your homework. Sometimes, before the robot can do the next part of the homework, it needs to ask your teacher for permission. This is like getting an "approval."
+
+### How the Robot Works
+
+1. **Getting Ready**: The robot is set up to work on a computer called "Ubuntu." This is just a fancy name for a type of computer system.
+
+2. **Waiting for Permission**: The robot starts a job where it has to wait for the teacher's approval. It says, "I'm waiting for approval!" 
+
+3. **Checking for Approval**: The robot keeps checking to see if the teacher has given permission. It looks for a special note called "approve.txt." This note is like a thumbs-up from the teacher.
+
+4. **Looping**: If the robot doesn't find the note, it says, "Approval not yet received. Waiting..." and then it takes a little break for 30 seconds before checking again. This is like waiting for a few moments before asking the teacher again.
+
+5. **Getting the Thumbs-Up**: Once the robot finds the "approve.txt" note, it says, "Approval received!" and then it can continue with the homework.
+
+### Quick Recap of Annotations
+
+1. **`approval:`** - This job is for manual approval.
+2. **`runs-on: ubuntu-latest`** - Getting Ready (setting up the environment).
+3. **`needs: manual_trigger`** - This indicates that the job needs a manual trigger to start.
+4. **`steps:`** - The steps that the robot (or code) will follow.
+5. **`- name: Wait for Approval`** - Waiting for Permission (the robot is now in the waiting phase).
+6. **`id: wait_for_approval`** - This is just an identifier for this step.
+7. **`run: |`** - This starts the commands that the robot will execute.
+8. **`echo "Waiting for approval..."`** - Checking for Approval (the robot announces it's waiting).
+9. **`while true; do`** - Looping (the robot will keep checking).
+10. **`if [ -f "approve.txt" ]; then`** - Getting the Thumbs-Up (checking for the approval note).
+11. **`echo "Approval received."`** - The robot announces it got the approval.
+12. **`break`** - This tells the robot to stop checking once it gets approval.
+13. **`echo "Approval not yet received. Waiting..."`** - If no approval, it says it's still waiting.
+14. **`sleep 30`** - Wait for 30 seconds before checking again.
+15. **`done`** - This ends the loop.
+
+In simple terms, this code is like a robot that waits for a teacher's permission before moving on to the next task, checking every 30 seconds until it gets the go-ahead!
+
 This way, you can control how and when your robot (or GitHub Actions) does its work!
