@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest  # This tells the robot what kind of machine to use
     steps:  # These are the steps the robot will follow
       - name: Checkout code  # First step: get the stuff it needs
-        uses: actions/checkout@v2  # This is like saying "go get my toys"
+        uses: actions/checkout@v4  # This is like saying "go get my toys"
       - name: Run a script  # Second step: do the actual chore
         run: echo "This is a manual trigger workflow."  # This is what the robot says when it finishes
 ```
