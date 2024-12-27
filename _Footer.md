@@ -1,6 +1,6 @@
 # Official Reference Pages:
 ### GitHub:
-[Docs](https://docs.github.com) | 
+[GitHub Docs](https://docs.github.com) | 
 [GNU Core Utilities](https://github.com/coreutils/coreutils) | 
 [Linux Kernel](https://github.com/torvalds/linux) | 
 [Docker](https://github.com/docker/docker) | 
