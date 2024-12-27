@@ -114,4 +114,4 @@ Using Docker Compose is helpful for several reasons:
 
 ## Conclusion
 
-In summary, Docker Compose is a powerful tool that helps you and friends manage, and organize multiple applications, and programs (toys) that need to work together in a fun and easy way. By using a simple list (`docker-compose.yml`), you can easily set up, run, and manage your applications in a way that’s organized and efficient. Just like having a fun playdate with your toys, Docker Compose makes it easy to create amazing projects with all the different parts working together smoothly!
+In summary, Docker Compose is a powerful tool that helps you and friends manage, and organize multiple programs (toys) that need to work together in a fun and easy way. By using a simple list (`docker-compose.yml`), you can easily set up, run, and manage your applications in a way that’s organized and efficient. Just like having a fun playdate with your toys, Docker Compose makes it easy to create amazing projects with all the different parts working together smoothly!
