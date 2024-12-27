@@ -6,7 +6,7 @@ Imagine you want to build a really cool LEGO city. In this city, you have differ
 
 ## Components of Docker Compose
 
-### 1. YAML File
+### 1. [YAML File](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Compose-YAML-File)
 - Think of this as your LEGO instruction book. It tells you what pieces (or parts) you need and how to put them together. In Docker Compose, this file is usually called `docker-compose.yml`. It’s written in a special way that computers can understand.
 
 ### 2. Services
