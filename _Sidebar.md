@@ -13,4 +13,4 @@
 - **Benefit**: Help manage time effectively to stay on top of school studies.
 
 #### 4. Simple
-- Always try to make it so easy that the only help an individual needs is from their parents.
+- A focus on reducing outside sources. The more an individual can think for themselves the better, But the paths to understanding it all should be so simple that they do not need to ask strangers for help.
