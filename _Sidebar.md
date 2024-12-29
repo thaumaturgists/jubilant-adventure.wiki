@@ -1,6 +1,6 @@
 ## Sidebar
 
-### Current Objectives
+### My Current Objectives
 
 #### 1. Docker Development
 - **Goal**: Achieve simple efficacy in creating a Dockerfile and image.
