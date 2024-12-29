@@ -11,3 +11,6 @@
 - **Goal**: Develop an eye-catching website.
 - **Purpose**: Make learning more engaging and fun.
 - **Benefit**: Help manage time effectively to stay on top of school studies.
+
+#### 4. Simple
+- Always try to make it so easy that the only help an individual needs is from their parents.
