@@ -16,6 +16,7 @@
 [postgres](https://github.com/postgres/postgres) | 
 [R](https://github.com/wch/r-source) | 
 [express](https://github.com/expressjs/express)
+[TypeScript](https://github.com/microsoft/TypeScript)
 
 [Kubernetes](https://github.com/kubernetes/kubernetes) | 
 [Ansible](https://github.com/ansible/ansible) |
