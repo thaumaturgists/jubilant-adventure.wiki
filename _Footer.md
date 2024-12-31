@@ -1,5 +1,12 @@
-# Official Reference Pages:
-### GitHub:
+# Footer
+For more information, visit our [Home Page - Currently under development``](https://github.com/thaumaturgists).
+
+Contact me at: [pcadams313@gmail.com](mailto:pcadams313@gmail.com)
+
+© 2024 Jubilant Adventure. [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
+
+#### Official Reference Pages:
+##### GitHub:
 [GitHub Docs](https://docs.github.com) | 
 [GNU Core Utilities](https://github.com/coreutils/coreutils) | 
 [Linux Kernel](https://github.com/torvalds/linux) | 
@@ -20,11 +27,11 @@
 
 [Kubernetes](https://github.com/kubernetes/kubernetes) | 
 [Ansible](https://github.com/ansible/ansible) |
-### Docker Hub:
+#### Docker Hub:
 [Docker Hub](https://hub.docker.com/) | 
 [Compose](https://docs.docker.com/compose/) | 
 [Volumes](https://docs.docker.com/engine/storage/volumes/) | 
-### Websites 
+#### Websites 
 [nginx.org](https://nginx.org/) | 
 [postgresql.org](https://www.postgresql.org/) | 
 [r-project.org](https://www.r-project.org/) | 
