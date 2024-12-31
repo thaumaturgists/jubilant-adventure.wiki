@@ -1,5 +1,5 @@
 # Footer
-For more information, visit our [Home Page - Currently under development``](https://github.com/thaumaturgists).
+For more information, visit our [Home Page - Currently under development](https://github.com/thaumaturgists).
 
 Contact me at: [pcadams313@gmail.com](mailto:pcadams313@gmail.com)
 
