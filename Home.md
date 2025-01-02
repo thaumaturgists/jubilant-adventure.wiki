@@ -4,7 +4,7 @@
 **Status**: undauntable (biannulate)
 
 ## Overview
-Welcome to the Jubilant Adventure Wiki! This project is dedicated to enhancing my learning of R(for **distributing** load differences) using Docker on GitHub. Here, you will find comprehensive documentation that details the learning process, project structure, and relevant information to help you navigate through the project.
+Welcome to the Jubilant Adventure Wiki! This project is dedicated to enhancing my learning of R(for **distributing** load differences), and using Docker on GitHub. Here, you will find comprehensive documentation that details the learning process, project structure, and relevant information to help you navigate through the project.
 
 ## Where it Begins
 I'm used to ignoring things when they are broken; it's not that I don't care, because I am reaching past the places that are broken, building tautophony backwords from. IT was always easy to fix something, but the real challenge was it staying fixed. We can imagine a future, and the entire path would be a mess, but we know what it's supposed to be like.
