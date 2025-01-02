@@ -14,7 +14,7 @@
 - **Purpose**: Make learning more engaging and fun.
 - **Benefit**: Help manage time effectively to stay on top of school studies.
 - **TypeScript**: Best to keep a habit of security.
-- **Current**: GitHub Pages, working on styles (stylesheet.css updated). Trying to make things more streamline.
+- **Current**: GitHub Pages, Trying to make things more streamline.
 
 #### 3. R Learning
 - learning R(for distributing load differences).
