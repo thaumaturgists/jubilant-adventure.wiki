@@ -20,4 +20,7 @@
 - learning R(for distributing load differences).
 
 #### 4. Simple
-- A focus on reducing outside sources. The more an individual can think for themselves the better, But the paths to understanding it all should be so simple that they do not need to ask strangers for help.
+- An emphasis on cutting back on external sources. The more independently a person can think, the better, but the routes to comprehension should be so straightforward that they don't require assistance from others.
+
+##### Summery
+My current objectives include Docker development, website creation, R learning, and simplifying processes. I aim to streamline processes, create engaging websites, maintain security, and focus on simplicity and independence.
