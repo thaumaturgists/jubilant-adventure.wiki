@@ -1,6 +1,7 @@
 ## Sidebar
 
 ### My Current Objectives
+### Aiming to be deployable and useable on v2
 
 #### 1. Docker Development
 - **Goal**: Achieve simple efficacy in creating a Dockerfile and image.
