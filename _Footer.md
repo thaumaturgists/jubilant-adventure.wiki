@@ -24,6 +24,7 @@ Contact me at: [pcadams313@gmail.com](mailto:pcadams313@gmail.com)
 [R](https://github.com/wch/r-source) | 
 [express](https://github.com/expressjs/express) |
 [TypeScript](https://github.com/microsoft/TypeScript) |
+[gpg4win](https://github.com/gpg/gpg4win) | 
 
 [Kubernetes](https://github.com/kubernetes/kubernetes) | 
 [Ansible](https://github.com/ansible/ansible) |
