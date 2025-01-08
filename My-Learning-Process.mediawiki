@@ -1,13 +1,13 @@
-# My Learning Process
+= My Learning Process =
 
-## Let's Start Where It Began
-The name **Jubilant-adventure** was prepared without my knowledge of the road it was on, and I had no control over its course until it was determined that it was a fitting name.
+== Let's Start Where It Began ==
+The name '''Jubilant-adventure''' was prepared without my knowledge of the road it was on, and I had no control over its course until it was determined that it was a fitting name.
 
 I'm not the best at anything when I start or very good, but you know, eventually, I could be.
 
-**Undauntable (biannulate)** is another inspiration to help for later; who knew what it would be for.
+'''Undauntable (biannulate)''' is another inspiration to help for later; who knew what it would be for.
 
-### Where It Began
+=== Where It Began ===
 ```
 This project aims to progress my learning of R (for distributing load differences), 
 using Docker on GitHub, and setting up a wiki with heavily detailed documentation.
@@ -21,12 +21,12 @@ The words "R for distributing load differences" came out of my mouth after I had
 
 As I write this, I am well aware that other resources are trying to get there before me. I'll explain why this is OK later. But for the time being, everything will be fine as long as they have a decent heart and are not greedy or anything.
 
-## The Rest
+== The Rest ==
 Asking provided the remainder of the README.
 
 I just asked a legacy AI to provide me with my project goals in a format similar to this:
 
-```
+<pre>
 Please make me a README.md based off the given information:
 
 jubilant-adventure
@@ -36,7 +36,7 @@ undauntable(biannulate)
 Where it Begins
 
 This project aims to progress my learning Docker on GitHub, and setting up a wiki with heavily detailed documentation.
-```
+</pre>
 
 The project goals, getting started, documentation, contributing, license, and contact all originated from there.
 
@@ -44,5 +44,5 @@ AI in legacy is useful for producing something new, in my opinion. Additionally,
 
 I began to create my unparalleled mess from top to bottom.
 
-
-###### This current doc enhanced with Quillbot(Non-login | we are not pets). Markdown formatted by AI
+== noted ==
+'''This current doc enhanced: MediaWiki helped by AI'''
