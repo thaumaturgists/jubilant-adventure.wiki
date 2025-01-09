@@ -8,7 +8,7 @@
 ## Sidebar
 
 ### My Current Objectives
-website
+cleaning up wiki and organization. website
 
 ### Aiming to be deployable and useable on v2
 
