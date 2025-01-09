@@ -1,3 +1,7 @@
+# Table of Contents
+Home
+
+---
 ## Sidebar
 
 ### My Current Objectives
