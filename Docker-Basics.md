@@ -1,6 +1,6 @@
 # Learning Docker: A Simple Guide
 
-## What is Docker?
+## [What is Docker?](https://docs.docker.com/get-started/docker-overview/)
 
 Imagine you have a toy box. In this toy box, you can keep all your toys organized. Docker is like a special toy box for computer programs. It helps developers keep their programs and everything they need to run them in one neat package called a container.
 
