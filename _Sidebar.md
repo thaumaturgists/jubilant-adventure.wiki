@@ -1,10 +1,9 @@
 # Table of Contents
-[Home](https://github.com/thaumaturgists/jubilant-adventure/wiki)
-
-[GitHub Integration](https://github.com/thaumaturgists/jubilant-adventure/wiki/GitHub-Integration)
-[Wiki Setup](https://github.com/thaumaturgists/jubilant-adventure/wiki/Wiki%E2%80%90-GitHub-Wiki-Setup-Guide)
-[Docker Basics](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Basics)
-[Setting Up Docker Compose](https://github.com/thaumaturgists/jubilant-adventure/wiki/Setting-Up-Docker-Compose)
+[Home](https://github.com/thaumaturgists/jubilant-adventure/wiki)<br><br>
+[GitHub Integration](https://github.com/thaumaturgists/jubilant-adventure/wiki/GitHub-Integration)<br><br>
+[Wiki Setup](https://github.com/thaumaturgists/jubilant-adventure/wiki/Wiki%E2%80%90-GitHub-Wiki-Setup-Guide)<br><br>
+[Docker Basics](https://github.com/thaumaturgists/jubilant-adventure/wiki/Docker-Basics)<br><br>
+[Setting Up Docker Compose](https://github.com/thaumaturgists/jubilant-adventure/wiki/Setting-Up-Docker-Compose)<br><br>
 ---
 ## Sidebar
 
