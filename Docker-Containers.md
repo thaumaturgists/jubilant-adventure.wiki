@@ -1,6 +1,6 @@
 # Understanding Docker Containers
 
-## 1. What is a Docker Container?
+## 1. [What is a Docker Container?](https://docs.docker.com/get-started/docker-overview/#containers)
 Imagine you have a toy box. Each toy in the box is different, and they all need their own special space to play without getting mixed up. A Docker container is like a special toy box for computer programs. It keeps everything a program needs—like its toys (code) and tools (libraries)—all together in one place so it can play nicely without bothering other programs.
 
 ## 2. Isolation
