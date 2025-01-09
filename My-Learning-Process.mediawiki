@@ -7,8 +7,8 @@ I'm not the best at anything when I start or very good, but you know, eventually
 
 '''Undauntable (biannulate)''' is another inspiration to help for later; who knew what it would be for.
 
-=== Where It Began ===
 ```
+Where It Begins
 This project aims to progress my learning of R (for distributing load differences), 
 using Docker on GitHub, and setting up a wiki with heavily detailed documentation.
 ```
